@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mini-project</title>
+    <style>
+      input {
+        border-color: blueviolet;
+        border-radius: 25px;
+        height: 30px;
+      }
+      button {
+        border-color: blueviolet;
+        background-color: bisque;
+        border-radius: 25px;
+        height: 35px;
+      }
+      img {
+        border-radius: 100px;
+        margin-bottom: 25px;
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+      }
+      p {
+        margin-bottom: 25px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Buruk Birhanu</h1>
+    <img src="Images/OIP.webp" alt="An image of laptop" style="" />
+    <p>Student at CSEC Astu bootcamp 😊</p>
+    <form action="">
+      <input type="text" placeholder="name" id="input1" />
+      <input type="email" placeholder="email" id="input2" />
+      <input type="text" placeholder="message" id="input3" />
+      <button onclick="show()">Submit</button>
+    </form>
+
+    <script>
+      function show() {
+        alert(`
+         Name: ${document.getElementById("input1").value}
+         email: ${document.getElementById("input2").value}
+         message: ${document.getElementById("input3").value}
+        `);
+      }
+    </script>
+  </body>
+</html>
